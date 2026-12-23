@@ -1,6 +1,28 @@
 {
   "runs": [
     {
+      "recordedAt": "2026-12-23T09:00:53.526Z",
+      "eventName": "cloudflare_cron",
+      "requestedTargetDate": "2026-12-23",
+      "outcome": "success",
+      "runId": "51292701790",
+      "runUrl": "https://github.com/asuka10ki/yoruneko-zoom/actions/runs/51292701790",
+      "success": true,
+      "date": "2026-12-23",
+      "meetingId": "89216377281",
+      "roomCount": 6,
+      "rooms": [
+        "猫の集会A",
+        "猫の集会B",
+        "相談したい人と聞きたい人が集う部屋",
+        "ただ黙って読書する部屋",
+        "休憩室（マイク・カメラオフ）",
+        "予備"
+      ],
+      "csvPath": "output/zoom-breakout-rooms.csv",
+      "logPath": "logs/2026-12-23.log"
+    },
+    {
       "recordedAt": "2026-12-22T09:00:57.146Z",
       "eventName": "cloudflare_cron",
       "requestedTargetDate": "2026-12-22",
@@ -2228,28 +2250,6 @@
       ],
       "csvPath": "output/zoom-breakout-rooms.csv",
       "logPath": "logs/2026-09-15.log"
-    },
-    {
-      "recordedAt": "2026-09-14T09:01:46.550Z",
-      "eventName": "cloudflare_cron",
-      "requestedTargetDate": "2026-09-14",
-      "outcome": "success",
-      "runId": "34825709763",
-      "runUrl": "https://github.com/asuka10ki/yoruneko-zoom/actions/runs/34825709763",
-      "success": true,
-      "date": "2026-09-14",
-      "meetingId": "89216377281",
-      "roomCount": 6,
-      "rooms": [
-        "猫の集会A",
-        "猫の集会B",
-        "相談したい人と聞きたい人が集う部屋",
-        "ただ黙って読書する部屋",
-        "休憩室（マイク・カメラオフ）",
-        "予備"
-      ],
-      "csvPath": "output/zoom-breakout-rooms.csv",
-      "logPath": "logs/2026-09-14.log"
     }
   ]
 }
