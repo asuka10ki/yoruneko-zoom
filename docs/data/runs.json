@@ -1,6 +1,28 @@
 {
   "runs": [
     {
+      "recordedAt": "2026-12-24T09:01:06.434Z",
+      "eventName": "cloudflare_cron",
+      "requestedTargetDate": "2026-12-24",
+      "outcome": "success",
+      "runId": "51550941077",
+      "runUrl": "https://github.com/asuka10ki/yoruneko-zoom/actions/runs/51550941077",
+      "success": true,
+      "date": "2026-12-24",
+      "meetingId": "89216377281",
+      "roomCount": 6,
+      "rooms": [
+        "猫の集会A",
+        "猫の集会B",
+        "相談したい人と聞きたい人が集う部屋",
+        "ただ黙って読書する部屋",
+        "休憩室（マイク・カメラオフ）",
+        "予備"
+      ],
+      "csvPath": "output/zoom-breakout-rooms.csv",
+      "logPath": "logs/2026-12-24.log"
+    },
+    {
       "recordedAt": "2026-12-23T09:00:53.526Z",
       "eventName": "cloudflare_cron",
       "requestedTargetDate": "2026-12-23",
@@ -2226,30 +2248,6 @@
       ],
       "csvPath": "output/zoom-breakout-rooms.csv",
       "logPath": "logs/2026-09-16.log"
-    },
-    {
-      "recordedAt": "2026-09-15T09:01:00.433Z",
-      "eventName": "cloudflare_cron",
-      "requestedTargetDate": "2026-09-15",
-      "outcome": "success",
-      "runId": "34950126697",
-      "runUrl": "https://github.com/asuka10ki/yoruneko-zoom/actions/runs/34950126697",
-      "success": true,
-      "date": "2026-09-15",
-      "meetingId": "89216377281",
-      "roomCount": 8,
-      "rooms": [
-        "興味がある英文を音読する会",
-        "教皇選挙読書会話し足りん",
-        "猫の集会A",
-        "猫の集会B",
-        "相談したい人と聞きたい人が集う部屋",
-        "ただ黙って読書する部屋",
-        "休憩室（マイク・カメラオフ）",
-        "予備"
-      ],
-      "csvPath": "output/zoom-breakout-rooms.csv",
-      "logPath": "logs/2026-09-15.log"
     }
   ]
 }
